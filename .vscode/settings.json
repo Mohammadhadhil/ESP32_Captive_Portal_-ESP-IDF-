@@ -1,0 +1,21 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.currentSetup": "c:\\Users\\Thariq\\esp\\v5.4.1\\esp-idf",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  },
+  "clangd.path": "C:\\Users\\Thariq\\.espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\Thariq\\Documents\\auto_open_browser_project\\build"
+  ],
+  "idf.portWin": "COM4",
+  "idf.flashType": "UART",
+  "idf.espIdfPathWin": "c:\\Users\\Thariq\\esp\\v5.4.1\\esp-idf",
+  "idf.toolsPathWin": "C:\\Users\\Thariq\\.espressif",
+  "idf.pythonInstallPath": "C:\\Users\\Thariq\\.espressif\\tools\\idf-python\\3.11.2\\python.exe"
+}
